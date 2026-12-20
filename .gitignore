@@ -34,6 +34,7 @@ frontend/data/
 *.sqlite3
 
 # Local backups & OS / editor files
+.vercel/
 .backups/
 .DS_Store
 Thumbs.db
