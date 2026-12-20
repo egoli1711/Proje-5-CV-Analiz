@@ -1,7 +1,8 @@
 # CV INTELLIGENCE – Proje Geliştirme Durumu (`DURUM.md`)
 
-**Son Güncelleme:** 2026-12-19  
+**Son Güncelleme:** 2026-12-20  
 **Proje Dizini:** `C:\Users\Egoli\Desktop\vektorel yazılım\proje5-cv_project126`  
+**GitHub Deposu:** https://github.com/egoli1711/Proje-5-CV-Analiz (Public, `main` — ilk commit: `6535c7e35782d145f8bac00f1c7f33fa3ac426a4`)  
 **Mimari:** Next.js 15 App Router (`frontend/`) + Python FastAPI (`backend/`) + Supabase PostgreSQL/Storage (`supabase/schema.sql`, yerel geliştirme için otomatik `node:sqlite` + yerel dosya deposu)
 
 ---
