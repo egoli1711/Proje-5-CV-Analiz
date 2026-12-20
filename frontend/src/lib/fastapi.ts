@@ -41,7 +41,7 @@ async function fetchWithTimeout(
       );
     }
     throw new FastAPIError(
-      "Arka plan FastAPI analiz servisine bağlanılamadı. Servisin http://127.0.0.1:8000 adresinde çalıştığından emin olun.",
+      "Arka plan FastAPI analiz servisine bağlanılamadı. Lütfen biraz sonra tekrar deneyin.",
       503
     );
   } finally {

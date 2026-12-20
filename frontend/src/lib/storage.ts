@@ -1,9 +1,14 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import crypto from "node:crypto";
 import { sanitizeFileName } from "./utils";
 
-const DATA_ROOT = path.resolve(process.cwd(), "data");
+const DATA_ROOT = process.env.DATA_DIR?.trim()
+  ? path.resolve(process.env.DATA_DIR.trim())
+  : process.env.VERCEL === "1"
+    ? path.join(os.tmpdir(), "cv_intelligence_data")
+    : path.resolve(process.cwd(), "data");
 const UPLOADS_ROOT = path.join(DATA_ROOT, "uploads");
 const REPORTS_ROOT = path.join(DATA_ROOT, "reports");
 
